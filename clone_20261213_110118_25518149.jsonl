@@ -1,0 +1,34 @@
+{"ts": 1797159678.548, "event": "start", "lot_id": 25518149, "test_mode": false}
+{"ts": 1797159678.548, "event": "step", "name": "parse_offer_url", "state": "ok"}
+{"ts": 1797159678.549, "event": "step", "name": "build_plan", "state": "begin"}
+{"ts": 1797159682.271, "event": "page_parsed", "lang": "ru", "detected": "ru", "params_count": 7}
+{"ts": 1797159682.271, "event": "source", "source": "page", "note": "страница лота загружена (язык ru, параметров 7)"}
+{"ts": 1797159685.409, "event": "source", "source": "get_lot_fields", "note": "недоступен: LotParsingError (нормально для чужого лота)"}
+{"ts": 1797159691.172, "event": "seller_card", "seller_id": 4991032, "found": true}
+{"ts": 1797159691.173, "event": "node", "node_id": 1670, "via": "seller_card", "page_node": 1670}
+{"ts": 1797159695.993, "event": "plan", "sub_name": "Аккаунты One Piece Bounty Rush", "node_id": 1670, "currency": "₽", "source": "страница лота"}
+{"ts": 1797159699.932, "event": "form_parsed", "fields": ["csrf_token", "form_created_at", "offer_id", "node_id", "location", "deleted", "fields[summary][ru]", "fields[summary][en]", "fields[desc][ru]", "fields[desc][en]", "fields[payment_msg][ru]", "fields[payment_msg][en]", "fields[images]", "auto_delivery", "secrets", "price", "amount", "active"], "required": [], "fallback_from_orig": false, "info": [{"name": "fields[summary][ru]", "label": "Краткое описание", "kind": "text", "required": false, "options": 0, "default": ""}, {"name": "fields[summary][en]", "label": "Short description", "kind": "text", "required": false, "options": 0, "default": ""}, {"name": "fields[desc][ru]", "label": "Подробное описание", "kind": "textarea", "required": false, "options": 0, "default": ""}, {"name": "fields[desc][en]", "label": "Detailed description", "kind": "textarea", "required": false, "options": 0, "default": ""}, {"name": "fields[payment_msg][ru]", "label": "Сообщение покупателю после оплаты", "kind": "textarea", "required": false, "options": 0, "default": ""}, {"name": "fields[payment_msg][en]", "label": "Message to the buyer after payment", "kind": "textarea", "required": false, "options": 0, "default": ""}, {"name": "auto_delivery", "label": "Автоматическая выдача", "kind": "checkbox", "required": false, "options": 1, "default": ""}, {"name": "secrets", "label": "Товары", "kind": "textarea", "required": false, "options": 0, "default": ""}, {"name": "price", "label": "Цена за 1 шт.", "kind": "text", "required": false, "options": 0, "default": ""}, {"name": "amount", "label": "Наличие", "kind": "text", "required": false, "options": 0, "default": ""}, {"name": "active", "label": "Активное", "kind": "checkbox", "required": false, "options": 1, "default": "on"}]}
+{"ts": 1797159699.933, "event": "field_value", "name": "form_created_at", "value": "1797159699", "from": "form", "label": "", "shown": null, "reason": null}
+{"ts": 1797159699.933, "event": "field_value", "name": "deleted", "value": "", "from": "form", "label": "", "shown": null, "reason": null}
+{"ts": 1797159699.933, "event": "field_value", "name": "fields[payment_msg][ru]", "value": "", "from": "empty", "label": "Сообщение покупателю после оплаты", "shown": null, "reason": "no_param"}
+{"ts": 1797159699.933, "event": "field_value", "name": "fields[payment_msg][en]", "value": "", "from": "empty", "label": "Message to the buyer after payment", "shown": null, "reason": "no_param"}
+{"ts": 1797159699.933, "event": "field_value", "name": "fields[images]", "value": "", "from": "form", "label": "Картинки", "shown": null, "reason": null}
+{"ts": 1797159699.933, "event": "ru_fields", "title": "ANDROID 💚 4500-5000 Бриллиантов 💛 4000+ золотых фрагментов 💛 100+ Персонажей 4/5 звёзд 💚 АВТОВЫДАЧА", "desc_len": 227}
+{"ts": 1797159703.943, "event": "page_parsed", "lang": "en", "detected": "ru", "params_count": 7}
+{"ts": 1797159703.944, "event": "en_translation_cache", "status": "miss"}
+{"ts": 1797159704.797, "event": "note", "text": "EN-название: машинный перевод"}
+{"ts": 1797159704.797, "event": "en_resolved", "what": "title", "src": "api", "dict_hits": 0}
+{"ts": 1797159704.797, "event": "en_translation_cache", "status": "miss"}
+{"ts": 1797159709.426, "event": "note", "text": "EN-описание: машинный перевод"}
+{"ts": 1797159709.426, "event": "en_resolved", "what": "desc", "src": "api", "dict_hits": 0}
+{"ts": 1797159709.426, "event": "price", "orig": 918.560454, "new": 1148.2, "note": "+25%", "mode": "percent"}
+{"ts": 1797159709.427, "event": "secrets_count", "count": 20, "mask": "<hidden>"}
+{"ts": 1797159709.427, "event": "auto", "orig_auto": true, "mode": "follow", "auto": true, "amount": 20}
+{"ts": 1797159709.427, "event": "fields_summary", "total": 2, "filled": 0}
+{"ts": 1797159709.427, "event": "cat_empty_optional", "count": 2, "labels": ["Сообщение покупателю после оплаты", "Message to the buyer after payment"]}
+{"ts": 1797159709.673, "event": "duplicates", "checked": true, "my_lots": 15, "found": null}
+{"ts": 1797159709.674, "event": "step", "name": "make_lot_fields", "state": "begin"}
+{"ts": 1797159709.674, "event": "make_lot_fields", "result": "ok", "renew": "ok", "keys": ["active", "amount", "auto_delivery", "deleted", "fields[desc][en]", "fields[desc][ru]", "fields[images]", "fields[payment_msg][en]", "fields[payment_msg][ru]", "fields[summary][en]", "fields[summary][ru]", "form_created_at", "node_id", "offer_id", "price"]}
+{"ts": 1797159709.674, "event": "step", "name": "do_save", "state": "begin"}
+{"ts": 1797159718.154, "event": "save", "result": "ok", "new_lot_id": 85053898, "note": ""}
+{"ts": 1797159718.155, "event": "end", "outcome": "success", "reason": ""}
